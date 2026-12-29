@@ -378,3 +378,22 @@
 | S372 | 2.1 | [图 13　8 月 6 日 14:15，明日方舟官号动态评论区](https://i0.hdslb.com/bfs/article/8de347ba2962d00e9bc53b77fd63b4e68f38feb5.jpg%401192w) | [图](previews/21-tb13.png) |
 | S373 | 2.1 | [六小时与质疑帖秒删同时出现](https://i0.hdslb.com/bfs/article/5b145092d0770581e7913efc8f85d1836b205d3b.jpg%401192w) | [图](previews/21-tb7.png) |
 | S374 | 2.1 | [六小时与几千楼同时出现](https://i0.hdslb.com/bfs/article/8a20202c39584be63ddb7d8a5120567a4f07d4b0.jpg%401192w) | [图](previews/21-tb6.png) |
+| S375 | 2.2 | [公告](https://c.tieba.baidu.com/p/7486207198?fr=good) | — |
+| S376 | 2.2 | [《原神往事2》](https://hanlingsha.cn/2022/03/18/原神往事二/) | — |
+| S377 | 2.2 | [贴吧游戏自己的公告](https://c.tieba.baidu.com/p/7483541020?fr=good) | — |
+| S378 | 2.2 | [较晚复述](https://www.233leyuan.com/post-detail/2094470347853283328) | — |
+| S379 | 2.2 | [Switch 吧精品页](https://tieba.baidu.com/f/good?cid=0&ie=utf-8&kw=switch&pn=50) | — |
+| S380 | 2.2 | [口袋妖怪吧征文](https://tieba.baidu.com/p/5965949399?fr=good) | — |
+| S381 | 2.2 | [2020 年的骰子机制攻略](https://www.gamersky.com/handbook/202010/1327404.shtml) | — |
+| S382 | 2.2 | [2018 年游戏日报](https://news.yxrb.net/liebao/2018/0712/77206.html) | — |
+| S383 | 2.2 | [8 月 27 日实习吧务公示](https://c.tieba.baidu.com/p/7515157265?fr=good) | — |
+| S384 | 2.2 | [10 月的吧规 V1.0](https://c.tieba.baidu.com/p/7567367872?fr=good) | — |
+| S385 | 2.2 | [2022 年 4 月 13 日公示](https://c.tieba.baidu.com/p/7795667458?fr=good) | — |
+| S386 | 2.2 | [预通知](https://tieba.baidu.com/p/7769331074) | — |
+| S387 | 2.2 | [投票楼](https://tieba.baidu.com/p/7777999709) | — |
+| S388 | 2.2 | [多特 8 月 9 日](https://m.duote.com/tech/mrfz/200005.html) | — |
+| S389 | 2.2 | [18183](https://www.18183.com/xinwen/202108/3598749.html) | — |
+| S390 | 2.2 | [当客](https://www.downkr.com/news/197794_1.html) | — |
+| S391 | 2.2 | [贴吧吧务管理精品目录](https://c.tieba.baidu.com/f/good?cid=3&ie=utf-8&kw=明日方舟) | — |
+| S392 | 2.2 | [QQ 群宣传](https://tiebapic.baidu.com/forum/w%3D580/sign%3Dd33edb7df1cd7b89e96c3a8b3f254291/bbb353c9a786c9177807898ede3d70cf3ac757ff.jpg?tbpicau=2027-01-09-05_c936492b6f770cfcd9c47b40eb88a545) | [图](previews/22-p27.png) |
+| S393 | 2.2 | [吧务名单](https://tiebapic.baidu.com/forum/w%3D580/sign%3D13e5e4c1e51fbe091c5ec31c5b610c30/06419d31e924b899c12fa28f79061d950b7bf6f5.jpg?tbpicau=2027-01-09-05_df2ed7e0286a01e6271182852375b861) | [图](previews/22-p28.png) |
