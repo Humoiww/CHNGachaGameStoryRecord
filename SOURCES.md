@@ -468,3 +468,30 @@
 | S462 | 2.4 | [来自星尘吧吧主发言](https://i0.hdslb.com/bfs/article/c5861da97348af96c707453d50b0f094dd559435.jpg%401192w) | [图](previews/24-y28.png) |
 | S463 | 2.4 | [知乎问题留图](https://pic.iyingdi.com/post/content/2023/12/01/16631488/2cee12b6-1c2f-4688-9769-bc5b937ae023.jpg?x-tos-process=image%2Fformat%2Cjpg%2Fquality%2CQ_70) | [图](previews/24-iy50.jpg) |
 | S464 | 2.4 | [杨颜转发](https://pic.iyingdi.com/post/content/2023/12/01/16631488/4a8691f5-a439-4ae0-9677-c58babf9ca08.jpg?x-tos-process=image%2Fformat%2Cjpg%2Fquality%2CQ_70) | [图](previews/24-iy51.jpg) |
+
+## 2.5　节目单、聊天与贴吧留存
+
+| 编号 | 章节 | 来源 | 预览 |
+| --- | --- | --- | --- |
+| S465 | 2.5 | [这位吧友](https://tieba.baidu.com/home/main?lp=home_follow_main&un=aive_in) | [图](previews/25-idx25.jpg) [图](previews/25-march25.jpg) |
+| S466 | 2.5 | [鹰角才发《终末地》概念 CG](https://www.bilibili.com/video/BV1iF411s7vc/) | — |
+| S467 | 2.5 | [游戏日报淖尔，1 月 18 日 17:28](https://news.yxrb.net/202201/18228374.html) | — |
+| S468 | 2.5 | [V 吧九月回述](https://n0099.com/tbm/posts/pid/145580329836) | — |
+| S469 | 2.5 | [九月已刊出的采访](https://www.gameres.com/forum/t/889041) | — |
+| S470 | 2.5 | [1 月 23 日《流光启明》节目单](https://www.bilibili.com/list/624757844?bvid=BV1C44y1W7F9&oid=978343023) | — |
+| S471 | 2.5 | [4 月 23 日看三周年直播，24 日发录像](https://www.bilibili.com/video/BV1A34y1e7BA/) | — |
+| S472 | 2.5 | [12 月 5 日战双二周年应援](https://www.bilibili.com/list/293187959?bvid=BV1p34y1X7Ew&oid=807142125) | — |
+| S473 | 2.5 | [1 月 28 日《风霜暂歇》](https://www.bilibili.com/video/BV1UP4y177n6/) | — |
+| S474 | 2.5 | [方舟新春会单品列表](https://www.bilibili.com/video/BV1yP4y177QG/) | — |
+| S475 | 2.5 | [THQEA，2021 年 8 月 5 日 13:11](https://www.bilibili.com/opus/555347448993495186) | — |
+| S476 | 2.5 | [寞桀緣才 2021 年 2 月的三游混剪](https://www.bilibili.com/list/293187959?bvid=BV1XK4y1Q7Du&oid=929249796) | — |
+| S477 | 2.5 | [3 月 30 日投票原楼](https://tieba.baidu.com/p/7777999709) | [图](previews/25-vote25.jpg) [图](previews/25-term25.jpg) |
+| S478 | 2.5 | [预通知](https://tieba.baidu.com/p/7769331074) | — |
+| S479 | 2.5 | [4 月 13 日公示](https://c.tieba.baidu.com/p/7795667458?fr=good) | — |
+| S480 | 2.5 | [原舟吧吧务管理精品目录](https://c.tieba.baidu.com/f/good?cid=3&ie=utf-8&kw=明日方舟) | — |
+| S481 | 2.5 | [5 月 26 日《鸣潮》先导预告](https://www.bilibili.com/video/BV18g411o7fH/) | — |
+| S482 | 2.5 | [27 日《昼前》](https://www.bilibili.com/video/BV1NB4y1X7Qo) | — |
+| S483 | 2.5 | [同日实机预告](https://www.3dmgame.com/news/202205/3843401.html) | — |
+| S484 | 2.5 | [杨颜动态](https://news.yxrb.net/uploadfile/2022/0118/20220118053049475.png) | [图](previews/25-JJ12.png) |
+| S485 | 2.5 | [聊天节选](https://news.yxrb.net/uploadfile/2022/0118/20220118053059254.png) | [图](previews/25-JJ13.png) |
+| S486 | 2.5 | [一只大哈鱼评论](https://news.yxrb.net/uploadfile/2022/0118/20220118053123463.png) | [图](previews/25-JJ15.png) |
