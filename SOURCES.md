@@ -495,3 +495,42 @@
 | S484 | 2.5 | [杨颜动态](https://news.yxrb.net/uploadfile/2022/0118/20220118053049475.png) | [图](previews/25-JJ12.png) |
 | S485 | 2.5 | [聊天节选](https://news.yxrb.net/uploadfile/2022/0118/20220118053059254.png) | [图](previews/25-JJ13.png) |
 | S486 | 2.5 | [一只大哈鱼评论](https://news.yxrb.net/uploadfile/2022/0118/20220118053123463.png) | [图](previews/25-JJ15.png) |
+
+## 3.1　首曝两天与跨楼记录
+
+| 编号 | 章节 | 来源 | 预览 |
+| --- | --- | --- | --- |
+| S487 | 3.1 | [S1 明日方舟国服七号楼 3765 层](https://stage1st.com/2b/forum.php?mod=viewthread&tid=2067334&extra=page%3D1&page=95) | [图1](previews/31-greena31.jpg) |
+| S488 | 3.1 | [S1 鸣潮楼 58 层](https://stage1st.com/2b/forum.php?mod=viewthread&tid=2059881&extra=page%3D1&page=2) | [图1](previews/31-part31.jpg) [图2](previews/31-pgr31.jpg) [图3](previews/31-eagle31.jpg) [图4](previews/31-cyber31.jpg) [图5](previews/31-greenb31.jpg) |
+| S489 | 3.1 | [BWIKI 早期大事记](https://wiki.biligame.com/wutheringwaves/index.php?title=鸣潮大事记&oldid=3006) | — |
+| S490 | 3.1 | [S1 楼里的 rgauss](https://stage1st.com/2b/thread-2059881-1-1.html) | — |
+| S491 | 3.1 | [先导预告](https://www.bilibili.com/video/BV18g411o7fH/) | — |
+| S492 | 3.1 | [游戏日报刊文](https://k.sina.com.cn/article_2603380640_9b2c6fa0001012jn2.html) | — |
+| S493 | 3.1 | [《昼前》](https://www.bilibili.com/video/BV1NB4y1X7Qo) | — |
+| S494 | 3.1 | [TapTap 单列的实录](https://www.taptap.cn/moment/279220902044896825) | [图1](previews/31-selena31.jpg) |
+| S495 | 3.1 | [游戏茶馆 5 月 27 日的报道](https://www.sohu.com/a/551563830_116126) | — |
+| S496 | 3.1 | [游戏葡萄](https://www.taptap.cn/moment/280027944506623138) | — |
+| S497 | 3.1 | [猫球博客转存的截图](https://xn--7qvz7xssa.com/i/11388369) | — |
+| S498 | 3.1 | [5 月 14 日 21:36，璃月の艾尔登之王发视频](https://www.bilibili.com/video/BV1zY4y147xn/) | — |
+| S499 | 3.1 | [村好剑七月整理](https://game.3loumao.org/141006) | — |
+| S500 | 3.1 | [5 月 26 日，悠悠《好活的延续》](https://www.taptap.cn/moment/279001604688973407) | [图1](previews/31-hh31.jpg) |
+| S501 | 3.1 | [战双英文社区 26 日](https://www.reddit.com/r/PunishingGrayRaven/comments/uxzbmv) | — |
+| S502 | 3.1 | [27 日贴实机的人](https://www.reddit.com/r/PunishingGrayRaven/comments/uyprib) | — |
+| S503 | 3.1 | [当晚 19:06 的系统分析](https://www.bilibili.com/video/BV1fF411V7BC/) | — |
+| S504 | 3.1 | [第 3 页](https://stage1st.com/2b/forum.php?mod=viewthread&tid=2059881&extra=page%3D1&page=3) | [图1](previews/31-game31.jpg) [图2](previews/31-pc31.jpg) [图3](previews/31-duo31.jpg) [图4](previews/31-zi31.jpg) |
+| S505 | 3.1 | [魏同学 27 日的首曝帖](https://www.taptap.cn/moment/279223130721878443) | [图1](previews/31-mhr31.jpg) [图2](previews/31-compare31.jpg) |
+| S506 | 3.1 | [另一边的英文讨论](https://www.reddit.com/r/WutheringWaves/comments/uyr0b0) | — |
+| S507 | 3.1 | [S1 专楼第 93 页](https://stage1st.com/2b/forum.php?mod=viewthread&tid=2067334&extra=page%3D1&page=93) | — |
+| S508 | 3.1 | [S1 专楼第 94 页](https://stage1st.com/2b/forum.php?mod=viewthread&tid=2067334&extra=page%3D1&page=94) | [图1](previews/31-ziak31.jpg) |
+| S509 | 3.1 | [S1 专楼第 96 页](https://stage1st.com/2b/forum.php?mod=viewthread&tid=2067334&extra=page%3D1&page=96) | [图1](previews/31-sign31.jpg) |
+| S510 | 3.1 | [S1 专楼第 97 页](https://stage1st.com/2b/forum.php?mod=viewthread&tid=2067334&extra=page%3D1&page=97) | — |
+| S511 | 3.1 | [Scq963不朽 2024 年补档的随机法环合集](https://www.bilibili.com/video/BV1ev421k7LY/) | — |
+| S512 | 3.1 | [5 月 31 日 12:26 的秧秧手书](https://www.bilibili.com/list/293187959?bvid=BV1Aa41177pk&oid=214604786) | — |
+| S513 | 3.1 | [战双新春会](https://www.bilibili.com/video/BV1UP4y177n6/) | — |
+| S514 | 3.1 | [17173 于 6 月 29 日转载的战双问答](https://news.17173.com/z/zspms/content/06292022/133817428.shtml?_platform=PC) | — |
+| S515 | 3.1 | [6 月 28 日已有前瞻总结](https://www.bilibili.com/list/7815280?bvid=BV14N4y1g7Up&oid=897984127) | — |
+| S516 | 3.1 | [5 月 4 日吧主标记拼图](https://xn--7qvz7xssa.com/i/o/ys/19592925.jpg) | [图1](previews/31-Wpic24.png) |
+| S517 | 3.1 | [蒲牢评论](https://p1.itc.cn/images01/20220527/2064d9778ac844e5ad583d37cf7cda3d.png) | [图1](previews/31-ZT0.png) |
+| S518 | 3.1 | [期待评价](https://p8.itc.cn/images01/20220527/42ead7d5d9e245049da90475f2d7c7f5.jpeg) | [图1](previews/31-ZT1.png) |
+| S519 | 3.1 | [六月追问](https://img2.tapimg.com/bbcode/etag/FkcK-VUyim2u65wpTWmotiRP6sGH.jpg) | [图1](previews/31-ZP3.png) |
+| S520 | 3.1 | [六月反串争议](https://img2.tapimg.com/bbcode/etag/FgSQXktGRkbKd0gzQ814H2h8vH0a.jpg) | [图1](previews/31-ZP4.png) |
