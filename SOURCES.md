@@ -342,9 +342,9 @@
 | S336 | 1.9 | [9 月 9 日两期 NGA 问卷对照](https://www.reddit.com/r/arknights/comments/pknr6k) | — |
 | S337 | 1.9 | [8 月 3 日的报道](https://finance.sina.com.cn/tech/2021-08-03/doc-ikqcfncc0755405.shtml) | — |
 | S338 | 1.9 | [双修玩家怜后来追记一场原神群争论](https://www.taptap.cn/moment/258635023509358336) | — |
-| S339 | 1.9 | [2022 年回顾所收截图](https://www.bilibili.com/opus/691075618440216584) | — |
+| S339 | 1.9、2.1 | [2022 年回顾所收截图](https://www.bilibili.com/opus/691075618440216584) | — |
 | S340 | 1.9 | [8 月 6 日 14:50，一名自称两边都玩的投稿者](https://www.bilibili.com/video/BV1p3411z7EE/) | — |
-| S341 | 1.9 | [原神一侧的后续纪事](https://www.hanlingsha.cn/2022/03/18/原神往事二/) | — |
+| S341 | 1.9、2.1 | [原神一侧的后续纪事](https://www.hanlingsha.cn/2022/03/18/原神往事二/) | — |
 | S342 | 1.9 | [2022 年 8 月 30 日的回顾](https://www.bilibili.com/opus/699998073587236897) | — |
 | S343 | 1.9 | [4399 在 2026 年 3 月的回顾](https://www.4399.com/pcgame/topic/52404971.html) | — |
 | S344 | 1.9 | [猫球所录的二月对照表](https://limaoqiu.com/i/17157081) | — |
@@ -356,3 +356,25 @@
 | S350 | 1.9 | [被指为明日方舟吧务群的一段聊天，只有 12:57，没露日期](https://i0.hdslb.com/bfs/article/53f54dc607696c554bf45c7bd9f816159f28a994.jpg%401192w) | [图](previews/19-tb14.png) |
 | S351 | 1.9 | [4399 留图，标题是夏日嘉年华限时活动宣传 PV，画面印着多索雷斯假日，评论 473.9 万](https://fs.img4399.com/bbs/202603/12/2026000772573/6DvSuXxUsT.562x452.png~740x0) | [图](previews/19-wall6.png) |
 | S352 | 1.9 | [4399 所存修墙评论，大节奏大修，小节奏小修，没节奏硬修](https://fs.img4399.com/bbs/202603/12/2026000772579/PRXEaZMAYK.550x158.png~740x0) | [图](previews/19-wall15.png) |
+| S353 | 2.1 | [当月存图页面](https://www.18183.com/xinwen/202108/3598748.html) | — |
+| S354 | 2.1 | [知乎，街角灯灭乌漆嘛黑](https://www.zhihu.com/question/477548163/answer/2042388651) | — |
+| S355 | 2.1 | [8 月 8 日零度留文](https://www.05sun.net/news/387841.html) | — |
+| S356 | 2.1 | [9 日特玩](https://m.te5.com/yuanshen/592634.html) | — |
+| S357 | 2.1 | [舟方所存的资料页](https://i0.hdslb.com/bfs/article/ab6529d0f7c8aa6fa2dfee57737afda3b6a6b859.jpg@1192w) | — |
+| S358 | 2.1 | [官号动态](https://t.bilibili.com/555690135851579909) | — |
+| S359 | 2.1 | [7 日 19:46 舟吧现状留档](https://www.bilibili.com/video/BV1Tg411j7YF/) | — |
+| S360 | 2.1 | [9 日原神区作者饼干suki的辟谣投稿](https://www.bilibili.com/video/BV1754y1E7pc/) | — |
+| S361 | 2.1 | [图 1　一画江山的主帖，底部气泡 1473，正文末尾截断](https://c-img.18183.com/images/2021/08/09/91df0957a0fa155c0721cfe3c650193d.jpg%40%2118183) | [图](previews/21-bb77.jpg) |
+| S362 | 2.1 | [绿色涂抹版](https://i0.hdslb.com/bfs/article/58176eb1a8c6fd75e30bb9b15813cb8113eaf6e6.jpg%401160w) | [图](previews/21-tb1.png) |
+| S363 | 2.1 | [贴纸版，露出四条楼中楼](https://i0.hdslb.com/bfs/article/294743106fe30303264c14470fa368a2f628a7fa.jpg%40932w_1492h) | [图](previews/21-tb11.png) |
+| S364 | 2.1 | [图 5　新mihoyo吧，二楼的追问和三楼的自述](https://c-img.18183.com/images/2021/08/09/3570f2607a1f97153f796ad5f3cfdede.jpg%40%2118183) | [图](previews/21-bb79.png) |
+| S365 | 2.1 | [bilibili 吧与明日方舟吧旧言论](https://i0.hdslb.com/bfs/article/e10b5e700487aa3c1f3b575f7575d9e40b5cc483.jpg%401192w) | [图](previews/21-tb16.png) |
+| S366 | 2.1 | [夏美丽吐槽吧旧言论](https://i0.hdslb.com/bfs/article/4046d96bf6551ab719d29ef88ec8cd13554e64ae.jpg%401192w) | [图](previews/21-tb17.png) |
+| S367 | 2.1 | [图 8　从下往上看。用户名下是发帖时间，最右侧是删帖时间](https://i0.hdslb.com/bfs/article/d66c31d81a372f654308884b4abf25a65b48c80c.png%401192w) | [图](previews/21-tb3.png) |
+| S368 | 2.1 | [图 9　22:53、23:05 和 23:17 的发帖栏。有人要道歉，有人还在问出处](https://i0.hdslb.com/bfs/article/e25769dea53c22cfee1c6a857a8d2921573e6652.png%401192w) | [图](previews/21-tb4.png) |
+| S369 | 2.1 | [18183 留存的删帖管理页](https://c-img.18183.com/images/2021/08/09/fec8dd979531679c2b29f5d4f02af01c.jpg%40%2118183) | [图](previews/21-bb78.png) |
+| S370 | 2.1 | [专栏所存的同一屏](https://i0.hdslb.com/bfs/article/e87d7cbc127ba31ca16bb821ec8d23c85cd1f17f.jpg%401192w) | [图](previews/21-tb12.png) |
+| S371 | 2.1 | [图 12　另一道知乎问题中的匿名回答重新引用了这张回执](https://i0.hdslb.com/bfs/article/4b9eda218f52e0af55fab520573e05af98595be3.jpg%401158w_1592h) | [图](previews/21-tb8.png) |
+| S372 | 2.1 | [图 13　8 月 6 日 14:15，明日方舟官号动态评论区](https://i0.hdslb.com/bfs/article/8de347ba2962d00e9bc53b77fd63b4e68f38feb5.jpg%401192w) | [图](previews/21-tb13.png) |
+| S373 | 2.1 | [六小时与质疑帖秒删同时出现](https://i0.hdslb.com/bfs/article/5b145092d0770581e7913efc8f85d1836b205d3b.jpg%401192w) | [图](previews/21-tb7.png) |
+| S374 | 2.1 | [六小时与几千楼同时出现](https://i0.hdslb.com/bfs/article/8a20202c39584be63ddb7d8a5120567a4f07d4b0.jpg%401192w) | [图](previews/21-tb6.png) |
